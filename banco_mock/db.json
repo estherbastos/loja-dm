@@ -1,42 +1,38 @@
 {
-  "tipos_pontos": [
+  "tipos_entrega": [
     {
       "id": 1,
-      "descricao": "Ao ponto"
+      "descricao": "Retirada na Loja (QNN 18 Conj. E Lote 01)"
     },
     {
       "id": 2,
-      "descricao": "Bem passada"
+      "descricao": "Entrega Motoboy DF / Entorno"
     },
     {
       "id": 3,
-      "descricao": "Mal passada"
+      "descricao": "Pedido Atacado (Retirada no Balcão)"
     },
     {
       "id": 4,
-      "descricao": "Boi morreu em vão de novo"
-    },
-    {
-      "id": 5,
-      "descricao": "Cru"
+      "descricao": "Envio via Transportadora"
     }
   ],
   "status_pedido": [
     {
       "id": 1,
-      "descricao": "Pedido em espera"
+      "descricao": "Aguardando pagamento"
     },
     {
       "id": 2,
-      "descricao": "Em produção"
+      "descricao": "Separando no estoque"
     },
     {
       "id": 3,
-      "descricao": "A caminho"
+      "descricao": "Saiu para entrega"
     },
     {
       "id": 4,
-      "descricao": "Entregue"
+      "descricao": "Entregue / Retirado"
     },
     {
       "id": 5,
@@ -49,146 +45,93 @@
   ],
   "pedidos": [
     {
-      "nome": "Fernando",
-      "ponto": {
+      "id": 1,
+      "nome": "Lucas Mendes",
+      "entrega": {
         "id": 1,
-        "descricao": "Ao ponto"
+        "descricao": "Retirada na Loja (QNN 18 Conj. E Lote 01)"
       },
-      "bebidas": [
+      "cabos_energia": [
         {
           "id": 1,
-          "nome": "Coca Cola Lata 310 ml",
-          "descricao": "",
-          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431408651d7d30645b9_75_75.jpeg",
-          "valor": 6,
-          "eh_novidade": false
-        },
-        {
-          "id": 3,
-          "nome": "Coca Cola Zero Lata 310 ml",
-          "descricao": "",
-          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431455651d7d5fd3661_75_75.jpeg",
-          "valor": 6,
+          "nome": "Cabo HDMI 2.0 Alta Velocidade 2m",
+          "descricao": "Suporte 4K Ultra HD reforçado",
+          "foto": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=80",
+          "valor": 18,
           "eh_novidade": false
         }
       ],
-      "complemento": [
+      "acessorios": [
         {
           "id": 1,
-          "nome": "Combo Bebida + Batata",
-          "descricao": "Batata ondulada sequinha e crocante temperada com lemon pepper + bebida de sua escolha",
-          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431534651d7daeba24e_75_75.jpeg",
-          "valor": 11,
-          "eh_novidade": true
-        },
-        {
-          "id": 2,
-          "nome": "Batata ondulada sequinha e crocante temperada com lemon pepper",
-          "descricao": "",
-          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431513651d7d99094b6_75_75.jpeg",
-          "valor": 7,
+          "nome": "Kit Pilhas Alcalinas AAA (4 un.)",
+          "descricao": "Ideal para controles remotos",
+          "foto": "https://images.unsplash.com/photo-1619641805634-b867f535071c?auto=format&fit=crop&w=600&q=80",
+          "valor": 10,
           "eh_novidade": false
         }
       ],
-      "burguer": {
-        "id": 1,
-        "nome": "Diretoria",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696429768651d76c8124dc_75_75.jpeg",
-        "descricao": "Delicioso pão de brioche selado na brasa com manteiga de leite, maionese especial de alho e ervas, tomate grelhado e defumado na brasa, suculento blend de 160 gramas, queijo derretido na brasa, molho suave de gorgonzola coberto de crispy de alho poró.",
-        "valor": 35,
+      "produto": {
+        "id": 101,
+        "nome": "Receptor Smart A2 Full HD / 4K",
+        "foto": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=600&q=80",
+        "descricao": "O campeão de vendas da DM! Sistema rápido, Wi-Fi integrado, controle remoto e acesso completo a canais, filmes e séries.",
+        "valor": 299.90,
         "eh_novidade": true
       },
-      "statusId": 5,
-      "id": 6
-    },
-    {
-      "nome": "Fenrnado",
-      "ponto": {
-        "id": 2,
-        "descricao": "Bem passada"
-      },
-      "bebidas": [
-        {
-          "id": 1,
-          "nome": "Coca Cola Lata 310 ml",
-          "descricao": "",
-          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431408651d7d30645b9_75_75.jpeg",
-          "valor": 6,
-          "eh_novidade": false
-        }
-      ],
-      "complemento": [
-        {
-          "id": 1,
-          "nome": "Combo Bebida + Batata",
-          "descricao": "Batata ondulada sequinha e crocante temperada com lemon pepper + bebida de sua escolha",
-          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431534651d7daeba24e_75_75.jpeg",
-          "valor": 11,
-          "eh_novidade": true
-        }
-      ],
-      "burguer": {
-        "id": 7,
-        "nome": "Churrasqueto",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/16978359266532eb960c34d_75_75.jpeg",
-        "descricao": "Delicioso hambúrguer no pão de brioche selado na brasa, com manteiga de leite, maionese especial com toque de alho e ervas, suculento blend de 120 gramas, triplo queijo cheddar derretido na brasa.",
-        "valor": 15,
-        "eh_novidade": true
-      },
-      "statusId": 5,
-      "id": 7
+      "statusId": 2
     }
   ],
   "opcionais": {
-    "complemento": [
+    "acessorios": [
       {
         "id": 1,
-        "nome": "Combo Bebida + Batata",
-        "descricao": "Batata ondulada sequinha e crocante temperada com lemon pepper + bebida de sua escolha",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431534651d7daeba24e_75_75.jpeg",
-        "valor": 11,
+        "nome": "Kit Pilhas Alcalinas AAA (4 un.)",
+        "descricao": "Ideal para controles remotos e eletrônicos",
+        "foto": "https://images.unsplash.com/photo-1619641805634-b867f535071c?auto=format&fit=crop&w=600&q=80",
+        "valor": 10.00,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Película 3D + Capa Anti-Impacto",
+        "descricao": "Proteção completa para smartphone",
+        "foto": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=600&q=80",
+        "valor": 20.00,
         "eh_novidade": true
       },
       {
-        "id": 2,
-        "nome": "Batata ondulada sequinha e crocante temperada com lemon pepper",
-        "descricao": "",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431513651d7d99094b6_75_75.jpeg",
-        "valor": 7,
+        "id": 3,
+        "nome": "Manguito Proteção UV50+ (Par)",
+        "descricao": "Tecido gelado ideal para sol, moto e esportes",
+        "foto": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80",
+        "valor": 8.90,
         "eh_novidade": false
       }
     ],
-    "bebidas": [
+    "cabos_energia": [
       {
         "id": 1,
-        "nome": "Coca Cola Lata 310 ml",
-        "descricao": "",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431408651d7d30645b9_75_75.jpeg",
-        "valor": 6,
+        "nome": "Cabo HDMI 2.0 Alta Velocidade 2m",
+        "descricao": "Conexão estável 4K para receptores e TVs",
+        "foto": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=80",
+        "valor": 18.00,
         "eh_novidade": false
       },
       {
         "id": 2,
-        "nome": "Shweppes Citrus 310 ml",
-        "descricao": "",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/16966989566521924cc9418_75_75.jpeg",
-        "valor": 6,
-        "eh_novidade": false
+        "nome": "Carregador Turbo 20W + Cabo Tipo-C",
+        "descricao": "Carregamento rápido homologado",
+        "foto": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=80",
+        "valor": 35.00,
+        "eh_novidade": true
       },
       {
         "id": 3,
-        "nome": "Coca Cola Zero Lata 310 ml",
-        "descricao": "",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431455651d7d5fd3661_75_75.jpeg",
-        "valor": 6,
-        "eh_novidade": false
-      },
-      {
-        "id": 4,
-        "nome": "Del Valle Uva Lata 290 ml",
-        "descricao": "",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431434651d7d4a1e285_75_75.jpeg",
-        "valor": 7,
+        "nome": "Fonte Universal para Notebook 90W",
+        "descricao": "Acompanha 8 pinos adaptadores para diversas marcas",
+        "foto": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=600&q=80",
+        "valor": 35.50,
         "eh_novidade": false
       }
     ]
@@ -196,70 +139,70 @@
   "menu": {
     "limitado": [
       {
-        "id": 1,
-        "nome": "Arretado",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1698926982654391866e311_75_75.jpeg",
-        "descricao": "Delicioso pão de brioche selado na brasa com manteiga de leite, maionese especial de alho e ervas, suculento blend de 160 gramas flambado na manteiga de garrafa, coberto de queijo coalho e finalizado com geléia de pimenta Queensberry",
-        "valor": 38,
+        "id": 101,
+        "nome": "Receptor Smart A2 Full HD / 4K",
+        "foto": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=600&q=80",
+        "descricao": "Carro-chefe da DM Distribuidor! Lote promocional com preço de atacado para seguidores. Alta estabilidade e imagem 4K.",
+        "valor": 299.90,
+        "eh_novidade": true
+      },
+      {
+        "id": 102,
+        "nome": "Smartwatch Sport Ultra Chrono",
+        "foto": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=600&q=80",
+        "descricao": "Acabamento metálico premium, faz e recebe ligações, monitoramento esportivo completo e bateria de longa duração. Poucas unidades!",
+        "valor": 167.50,
         "eh_novidade": true
       }
     ],
-    "burgues": [
+    "produtos": [
       {
         "id": 1,
-        "nome": "Diretoria",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696429768651d76c8124dc_75_75.jpeg",
-        "descricao": "Delicioso pão de brioche selado na brasa com manteiga de leite, maionese especial de alho e ervas, tomate grelhado e defumado na brasa, suculento blend de 160 gramas, queijo derretido na brasa, molho suave de gorgonzola coberto de crispy de alho poró.",
-        "valor": 35,
+        "nome": "Fone Bluetooth TWS Pro",
+        "foto": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=600&q=80",
+        "descricao": "Som potente com graves reforçados, estojo carregador compacto e microfone embutido para chamadas.",
+        "valor": 49.90,
         "eh_novidade": true
       },
       {
         "id": 2,
-        "nome": "Veggie",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696429812651d76f4d8671_75_75.jpeg",
-        "descricao": "Delicioso pão de brioche selado na brasa com manteiga de leite, maionese secreta, tomate assado e defumado na lenha frutífera, blend de arroz negro, batata baroa e Shimeji 150 gramas grelhado e regado ao azeite , queijo derretido na brasa e molho secreto de cebola caramelizada, tudo preparado com aquele sabor de churrasco.",
-        "valor": 35,
+        "nome": "Luminária Solar de Parede LED",
+        "foto": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=600&q=80",
+        "descricao": "Sensor de presença automático, placa solar integrada e alta luminosidade para áreas externas sem gastar energia.",
+        "valor": 39.50,
         "eh_novidade": true
       },
       {
         "id": 3,
-        "nome": "Doritos",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696429871651d772fb9fbe_75_75.jpeg",
-        "descricao": "Delicioso pão de brioche selado na brasa com manteiga de leite, maionese especial, suculento blend de 160 gramas, queijo cheddar derretido na brasa, cream cheese e Doritos.",
-        "valor": 32,
-        "eh_novidade": true
+        "nome": "Power Bank 20.000mAh Turbo",
+        "foto": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=600&q=80",
+        "descricao": "Carrega até 4 vezes o seu celular, visor digital de porcentagem e múltiplas saídas USB.",
+        "valor": 89.90,
+        "eh_novidade": false
       },
       {
         "id": 4,
-        "nome": "Campeiro",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696432070651d7fc6b7c98_75_75.jpeg",
-        "descricao": "Delicioso pão de brioche selado na brasa com manteiga de leite, maionese especial de alho e ervas, alface americana fresca e crocante, tomate grelhado e defumado, suculento hambúrguer de 160 gramas, queijo derretido na brasa.",
-        "valor": 30,
-        "eh_novidade": true
+        "nome": "Base Carregadora Dupla Controle PS4/PS5",
+        "foto": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=600&q=80",
+        "descricao": "Carrega dois controles simultaneamente com LED indicador de carga e encaixe rápido.",
+        "valor": 32.50,
+        "eh_novidade": false
       },
       {
         "id": 5,
-        "nome": "Braseirão",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1701549228656b94ac481d3_75_75.jpeg",
-        "descricao": "Delicioso hambúrguer no pão de brioche selado na brasa, com manteiga de leite, maionese especial com toque de alho e ervas, dois suculentos blend's de 160 gramas e queijo mussarela derretido na brasa.",
-        "valor": 30,
+        "nome": "Garrafa / Copo Térmico Inox 800ml",
+        "foto": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=600&q=80",
+        "descricao": "Parede dupla a vácuo com alça reforçada, conserva bebida gelada por até 24h e quente por 12h.",
+        "valor": 54.90,
         "eh_novidade": true
       },
       {
         "id": 6,
-        "nome": "Braseiro",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696432090651d7fda3ebe1_75_75.jpeg",
-        "descricao": "Delicioso hambúrguer no pão de brioche selado na brasa, com manteiga de leite, maionese especial com toque de alho e ervas, suculento blend de 160 gramas, triplo queijo cheddar derretido na brasa.",
-        "valor": 20,
-        "eh_novidade": true
-      },
-      {
-        "id": 7,
-        "nome": "Churrasqueto",
-        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/16978359266532eb960c34d_75_75.jpeg",
-        "descricao": "Delicioso hambúrguer no pão de brioche selado na brasa, com manteiga de leite, maionese especial com toque de alho e ervas, suculento blend de 120 gramas, triplo queijo cheddar derretido na brasa.",
-        "valor": 15,
-        "eh_novidade": true
+        "nome": "Termômetro Digital Infravermelho Laser",
+        "foto": "https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?auto=format&fit=crop&w=600&q=80",
+        "descricao": "Medição instantânea sem contato com visor LCD iluminado. Uso doméstico e comercial.",
+        "valor": 52.50,
+        "eh_novidade": false
       }
     ]
   }
