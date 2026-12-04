@@ -2,7 +2,13 @@
   <nav class="navbar navbar-dark dm-navbar border-bottom border-white border-2 shadow-sm">
     <div class="container">
       <router-link to="/" class="navbar-brand fw-bold d-flex align-items-center gap-2 text-white">
-        <span class="badge bg-white text-primary fw-bolder fs-6 px-2 py-1 shadow-sm">DM</span>
+        <img
+          src="/img/logo_dm.png"
+          alt="Logo DM Distribuidor"
+          width="44"
+          height="44"
+          class="rounded-circle bg-white shadow-sm"
+        />
         <div class="lh-1">
           <span class="d-block fs-5 fw-bold">DM DISTRIBUIDOR</span>
           <small class="text-white-50" style="font-size: 0.72rem">@dm_shopstore • Tudo em um só lugar</small>

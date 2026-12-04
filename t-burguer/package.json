@@ -1,5 +1,5 @@
 {
-  "name": "tburguer",
+  "name": "t-burguer",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -18,5 +18,6 @@
     "@vue/cli-plugin-babel": "~5.0.0",
     "@vue/cli-plugin-router": "~5.0.0",
     "@vue/cli-service": "~5.0.0"
-  }
+  },
+  "description": "DM Distribuidor — projeto final (T-Burger adaptado para loja de eletrônicos)"
 }
